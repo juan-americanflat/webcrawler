@@ -1,13 +1,13 @@
 {
   "target": "americanflat.com",
-  "total_ranked_keywords": 6002,
+  "total_ranked_keywords": 6905,
   "analyzed_keywords": 1000,
-  "estimated_monthly_traffic": 19371,
+  "estimated_monthly_traffic": 59468,
   "position_bands": {
-    "top3": 200,
-    "page1": 403,
-    "page2": 169,
-    "page3plus": 228
+    "top3": 179,
+    "page1": 436,
+    "page2": 199,
+    "page3plus": 186
   },
-  "generated_at": "2026-11-24T01:34:04+00:00"
+  "generated_at": "2026-12-01T04:34:53+00:00"
 }
