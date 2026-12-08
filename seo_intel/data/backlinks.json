@@ -2,34 +2,34 @@
   "summary": [
     {
       "domain": "americanflat.com",
-      "rank": 346,
-      "backlinks": 3694,
-      "referring_domains": 449,
-      "referring_main_domains": 436,
+      "rank": 347,
+      "backlinks": 3754,
+      "referring_domains": 467,
+      "referring_main_domains": 447,
       "is_target": true
     },
     {
       "domain": "michaels.com",
-      "rank": 477,
-      "backlinks": 820386,
-      "referring_domains": 63698,
-      "referring_main_domains": 60297,
+      "rank": 475,
+      "backlinks": 747583,
+      "referring_domains": 57174,
+      "referring_main_domains": 53883,
       "is_target": false
     },
     {
       "domain": "arttoframe.com",
-      "rank": 285,
-      "backlinks": 7260,
-      "referring_domains": 1448,
-      "referring_main_domains": 1276,
+      "rank": 284,
+      "backlinks": 6914,
+      "referring_domains": 1370,
+      "referring_main_domains": 1194,
       "is_target": false
     },
     {
       "domain": "modernmemorydesign.com",
-      "rank": 214,
-      "backlinks": 2285,
-      "referring_domains": 528,
-      "referring_main_domains": 472,
+      "rank": 212,
+      "backlinks": 2209,
+      "referring_domains": 509,
+      "referring_main_domains": 446,
       "is_target": false
     }
   ],
@@ -72,7 +72,7 @@
     },
     {
       "domain": "loopabroad.com",
-      "rank": 63,
+      "rank": 62,
       "backlinks": 164,
       "first_seen": "2026-08-27"
     },
@@ -81,6 +81,12 @@
       "rank": 56,
       "backlinks": 38,
       "first_seen": "2026-10-09"
+    },
+    {
+      "domain": "kitchprep.com",
+      "rank": 51,
+      "backlinks": 3,
+      "first_seen": "2026-12-05"
     },
     {
       "domain": "framesonthewall.com",
@@ -191,6 +197,12 @@
       "first_seen": "2025-07-31"
     },
     {
+      "domain": "delilah.com",
+      "rank": 21,
+      "backlinks": 12,
+      "first_seen": "2026-11-29"
+    },
+    {
       "domain": "wiza.co",
       "rank": 21,
       "backlinks": 4,
@@ -213,12 +225,6 @@
       "rank": 19,
       "backlinks": 2,
       "first_seen": "2023-10-07"
-    },
-    {
-      "domain": "delilah.com",
-      "rank": 14,
-      "backlinks": 9,
-      "first_seen": "2026-11-29"
     },
     {
       "domain": "intheplayroom.co.uk",
@@ -261,6 +267,12 @@
       "rank": 9,
       "backlinks": 2,
       "first_seen": "2024-04-27"
+    },
+    {
+      "domain": "remotery.co",
+      "rank": 7,
+      "backlinks": 3,
+      "first_seen": "2026-12-04"
     },
     {
       "domain": "shinesto.com",
@@ -317,22 +329,10 @@
       "first_seen": "2021-10-25"
     },
     {
-      "domain": "knowyourdtc.com",
+      "domain": "demirlaw.com",
       "rank": 0,
       "backlinks": 1,
-      "first_seen": "2026-12-01"
-    },
-    {
-      "domain": "bomcaminho.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-01"
-    },
-    {
-      "domain": "pepperdine.edu",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-08"
     }
   ],
   "anchors": [
@@ -358,8 +358,8 @@
     },
     {
       "anchor": "americanflat",
-      "backlinks": 66,
-      "referring_domains": 63
+      "backlinks": 67,
+      "referring_domains": 64
     },
     {
       "anchor": "View",
@@ -368,13 +368,18 @@
     },
     {
       "anchor": "High Quality Dofollow Backlinks DA 50 PA 40 Premium PBN Network Service americanflat.com Rank First Page Google Fast SEO Link Building Buy Backlinks Online Cheap",
-      "backlinks": 32,
-      "referring_domains": 32
+      "backlinks": 35,
+      "referring_domains": 35
     },
     {
       "anchor": "Visit official website ↗",
       "backlinks": 31,
       "referring_domains": 1
+    },
+    {
+      "anchor": "Reliable Guest Post Service to Strengthen Your Link Profile. Strengthen Website Reputation, and Grow Your Business Online.",
+      "backlinks": 25,
+      "referring_domains": 25
     },
     {
       "anchor": "Wall Art",
@@ -402,11 +407,6 @@
       "referring_domains": 2
     },
     {
-      "anchor": "Reliable Guest Post Service to Strengthen Your Link Profile. Strengthen Website Reputation, and Grow Your Business Online.",
-      "backlinks": 14,
-      "referring_domains": 14
-    },
-    {
       "anchor": "Shower Curtains",
       "backlinks": 14,
       "referring_domains": 2
@@ -415,6 +415,11 @@
       "anchor": "Shop Now",
       "backlinks": 12,
       "referring_domains": 2
+    },
+    {
+      "anchor": "Fleecy Sherpa Blanket",
+      "backlinks": 11,
+      "referring_domains": 1
     },
     {
       "anchor": "Source ↗",
@@ -430,11 +435,6 @@
       "anchor": "www.americanflat.com",
       "backlinks": 11,
       "referring_domains": 8
-    },
-    {
-      "anchor": "LEARN MORE",
-      "backlinks": 10,
-      "referring_domains": 2
     }
   ],
   "history": [
@@ -525,9 +525,131 @@
       "lost_referring_domains": 16,
       "new_backlinks": 1743,
       "lost_backlinks": 99
+    },
+    {
+      "date": "2026-11-30",
+      "referring_domains": 458,
+      "new_referring_domains": 40,
+      "lost_referring_domains": 6,
+      "new_backlinks": 86,
+      "lost_backlinks": 24
     }
   ],
   "gained": [
+    {
+      "domain": "demirlaw.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-08"
+    },
+    {
+      "domain": "seostrengthchecker.website",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "domain": "world-shopping-guide.com",
+      "rank": 0,
+      "backlinks": 12,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "domain": "clinto.shop",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "domain": "bye.fyi",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-07"
+    },
+    {
+      "domain": "frederickrealestateonline.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "domain": "newsvalley.net",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "domain": "frameology.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-06"
+    },
+    {
+      "domain": "kitchprep.com",
+      "rank": 51,
+      "backlinks": 3,
+      "first_seen": "2026-12-05"
+    },
+    {
+      "domain": "teaserspublichouse.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-04"
+    },
+    {
+      "domain": "shihabdigitalsolutions.com",
+      "rank": 0,
+      "backlinks": 4,
+      "first_seen": "2026-12-04"
+    },
+    {
+      "domain": "huntob.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-04"
+    },
+    {
+      "domain": "remotery.co",
+      "rank": 7,
+      "backlinks": 3,
+      "first_seen": "2026-12-04"
+    },
+    {
+      "domain": "stograph.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-03"
+    },
+    {
+      "domain": "wioutlet.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-03"
+    },
+    {
+      "domain": "northern.edu",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-03"
+    },
+    {
+      "domain": "onlinegamblingbonus.online",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-02"
+    },
+    {
+      "domain": "realwinningonlinecasino.online",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-02"
+    },
+    {
+      "domain": "sccs.net",
+      "rank": 0,
+      "backlinks": 4,
+      "first_seen": "2026-12-01"
+    },
     {
       "domain": "knowyourdtc.com",
       "rank": 0,
@@ -549,13 +671,13 @@
     {
       "domain": "merrigoldfinance.com",
       "rank": 0,
-      "backlinks": 1,
+      "backlinks": 2,
       "first_seen": "2026-11-30"
     },
     {
       "domain": "prepaidgiftbalance.online",
       "rank": 0,
-      "backlinks": 1,
+      "backlinks": 7,
       "first_seen": "2026-11-29"
     },
     {
@@ -563,123 +685,15 @@
       "rank": 0,
       "backlinks": 1,
       "first_seen": "2026-11-29"
-    },
-    {
-      "domain": "delilah.com",
-      "rank": 14,
-      "backlinks": 9,
-      "first_seen": "2026-11-29"
-    },
-    {
-      "domain": "stromectol-europe.site",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-29"
-    },
-    {
-      "domain": "dailywritemagazine.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-29"
-    },
-    {
-      "domain": "onlinecasinogamesforrealmoneyusa.online",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-29"
-    },
-    {
-      "domain": "recipefoodrevolution.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-28"
-    },
-    {
-      "domain": "autowellcar.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-28"
-    },
-    {
-      "domain": "onlinecasinouknew.online",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-28"
-    },
-    {
-      "domain": "ku3933net22.click",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-27"
-    },
-    {
-      "domain": "ta88vn.one",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-27"
-    },
-    {
-      "domain": "stillopen.work",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-27"
-    },
-    {
-      "domain": "luvemhome.com",
-      "rank": 32,
-      "backlinks": 4,
-      "first_seen": "2026-11-27"
-    },
-    {
-      "domain": "yukai.uk",
-      "rank": 0,
-      "backlinks": 2,
-      "first_seen": "2026-11-27"
-    },
-    {
-      "domain": "ashleywinndesign.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-27"
-    },
-    {
-      "domain": "callutheran.edu",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-26"
-    },
-    {
-      "domain": "academicworks.com",
-      "rank": 25,
-      "backlinks": 2,
-      "first_seen": "2026-11-26"
-    },
-    {
-      "domain": "bestseocheckerfree.online",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-19"
-    },
-    {
-      "domain": "lsu.edu",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-17"
-    },
-    {
-      "domain": "salvagecoindy.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-17"
-    },
-    {
-      "domain": "bluestarfam.org",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-11-17"
     }
   ],
   "lost": [
+    {
+      "domain": "drjack.world",
+      "rank": 0,
+      "backlinks": 2,
+      "lost_date": "2026-12-06"
+    },
     {
       "domain": "screenshots.wiki",
       "rank": 0,
@@ -737,14 +751,8 @@
     {
       "domain": "bye.fyi",
       "rank": 0,
-      "backlinks": 2,
-      "lost_date": "2026-11-02"
-    },
-    {
-      "domain": "drjack.world",
-      "rank": 0,
       "backlinks": 1,
-      "lost_date": "2026-10-31"
+      "lost_date": "2026-11-02"
     },
     {
       "domain": "designjobs.careers",
@@ -831,5 +839,5 @@
       "lost_date": "2026-08-20"
     }
   ],
-  "generated_at": "2026-12-01T04:35:14+00:00"
+  "generated_at": "2026-12-08T03:26:30+00:00"
 }

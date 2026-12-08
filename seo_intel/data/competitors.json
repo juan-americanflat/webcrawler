@@ -147,17 +147,17 @@
     "type": "competitor"
   },
   {
-    "domain": "framedestination.com",
-    "shared_keywords": 1760,
-    "their_traffic": 33667,
-    "their_keywords": 12673,
-    "type": "competitor"
-  },
-  {
     "domain": "crateandbarrel.com",
     "shared_keywords": 1760,
     "their_traffic": 1800516,
     "their_keywords": 506981,
+    "type": "competitor"
+  },
+  {
+    "domain": "framedestination.com",
+    "shared_keywords": 1760,
+    "their_traffic": 33667,
+    "their_keywords": 12673,
     "type": "competitor"
   },
   {
