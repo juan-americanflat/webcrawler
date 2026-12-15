@@ -1,170 +1,170 @@
 [
   {
     "domain": "amazon.com",
-    "shared_keywords": 6423,
-    "their_traffic": 249469333,
-    "their_keywords": 37336489,
+    "shared_keywords": 7046,
+    "their_traffic": 214397552,
+    "their_keywords": 38634082,
     "type": "marketplace"
   },
   {
     "domain": "walmart.com",
-    "shared_keywords": 5755,
-    "their_traffic": 112416666,
-    "their_keywords": 19152003,
-    "type": "marketplace"
-  },
-  {
-    "domain": "etsy.com",
-    "shared_keywords": 5620,
-    "their_traffic": 24086828,
-    "their_keywords": 13796663,
+    "shared_keywords": 6334,
+    "their_traffic": 103534475,
+    "their_keywords": 20038907,
     "type": "marketplace"
   },
   {
     "domain": "youtube.com",
-    "shared_keywords": 5619,
-    "their_traffic": 705899039,
-    "their_keywords": 145120552,
+    "shared_keywords": 6264,
+    "their_traffic": 614568718,
+    "their_keywords": 148886793,
+    "type": "marketplace"
+  },
+  {
+    "domain": "etsy.com",
+    "shared_keywords": 6202,
+    "their_traffic": 22856002,
+    "their_keywords": 14421658,
     "type": "marketplace"
   },
   {
     "domain": "target.com",
-    "shared_keywords": 4987,
-    "their_traffic": 57515512,
-    "their_keywords": 8074855,
+    "shared_keywords": 5472,
+    "their_traffic": 52903373,
+    "their_keywords": 8508507,
     "type": "marketplace"
   },
   {
     "domain": "michaels.com",
-    "shared_keywords": 4923,
-    "their_traffic": 3441606,
-    "their_keywords": 938773,
+    "shared_keywords": 5405,
+    "their_traffic": 3008957,
+    "their_keywords": 988565,
     "type": "competitor"
   },
   {
     "domain": "ebay.com",
-    "shared_keywords": 4597,
-    "their_traffic": 63897152,
-    "their_keywords": 27108845,
+    "shared_keywords": 5037,
+    "their_traffic": 57379290,
+    "their_keywords": 28088014,
+    "type": "marketplace"
+  },
+  {
+    "domain": "instagram.com",
+    "shared_keywords": 4492,
+    "their_traffic": 550994571,
+    "their_keywords": 99825435,
     "type": "marketplace"
   },
   {
     "domain": "arttoframe.com",
-    "shared_keywords": 4125,
-    "their_traffic": 358642,
-    "their_keywords": 20478,
+    "shared_keywords": 4462,
+    "their_traffic": 283546,
+    "their_keywords": 21782,
     "type": "competitor"
   },
   {
-    "domain": "instagram.com",
-    "shared_keywords": 4066,
-    "their_traffic": 590308974,
-    "their_keywords": 97553790,
-    "type": "marketplace"
-  },
-  {
     "domain": "homedepot.com",
-    "shared_keywords": 4025,
-    "their_traffic": 32581664,
-    "their_keywords": 5906846,
+    "shared_keywords": 4444,
+    "their_traffic": 26693655,
+    "their_keywords": 6214610,
     "type": "marketplace"
   },
   {
     "domain": "wayfair.com",
-    "shared_keywords": 3923,
-    "their_traffic": 5933800,
-    "their_keywords": 1799432,
+    "shared_keywords": 4374,
+    "their_traffic": 5179191,
+    "their_keywords": 1929661,
     "type": "marketplace"
   },
   {
     "domain": "pinterest.com",
-    "shared_keywords": 3378,
-    "their_traffic": 136112036,
-    "their_keywords": 37880010,
+    "shared_keywords": 3719,
+    "their_traffic": 117960135,
+    "their_keywords": 39031995,
     "type": "marketplace"
   },
   {
     "domain": "modernmemorydesign.com",
-    "shared_keywords": 3340,
-    "their_traffic": 37334,
-    "their_keywords": 17468,
+    "shared_keywords": 3645,
+    "their_traffic": 31598,
+    "their_keywords": 18782,
     "type": "competitor"
   },
   {
     "domain": "facebook.com",
-    "shared_keywords": 3018,
-    "their_traffic": 843510189,
-    "their_keywords": 136372771,
+    "shared_keywords": 3371,
+    "their_traffic": 768555247,
+    "their_keywords": 140485322,
     "type": "marketplace"
   },
   {
     "domain": "frameusa.com",
-    "shared_keywords": 2894,
-    "their_traffic": 93602,
-    "their_keywords": 12549,
+    "shared_keywords": 3252,
+    "their_traffic": 75445,
+    "their_keywords": 13674,
     "type": "competitor"
   },
   {
     "domain": "pictureframes.com",
-    "shared_keywords": 2826,
-    "their_traffic": 102830,
-    "their_keywords": 12178,
+    "shared_keywords": 3108,
+    "their_traffic": 74712,
+    "their_keywords": 13184,
     "type": "competitor"
   },
   {
-    "domain": "reddit.com",
-    "shared_keywords": 2057,
-    "their_traffic": 594869472,
-    "their_keywords": 94989571,
-    "type": "marketplace"
-  },
-  {
     "domain": "hobbylobby.com",
-    "shared_keywords": 2051,
-    "their_traffic": 9962123,
-    "their_keywords": 502480,
+    "shared_keywords": 2283,
+    "their_traffic": 9464862,
+    "their_keywords": 528810,
     "type": "competitor"
   },
   {
     "domain": "webpictureframes.com",
-    "shared_keywords": 2044,
-    "their_traffic": 31865,
-    "their_keywords": 9177,
+    "shared_keywords": 2256,
+    "their_traffic": 23961,
+    "their_keywords": 10040,
     "type": "competitor"
   },
   {
-    "domain": "tiktok.com",
-    "shared_keywords": 1951,
-    "their_traffic": 74576169,
-    "their_keywords": 45577809,
+    "domain": "reddit.com",
+    "shared_keywords": 2225,
+    "their_traffic": 533503798,
+    "their_keywords": 96863300,
     "type": "marketplace"
   },
   {
-    "domain": "potterybarn.com",
-    "shared_keywords": 1768,
-    "their_traffic": 2149170,
-    "their_keywords": 433073,
-    "type": "competitor"
+    "domain": "tiktok.com",
+    "shared_keywords": 2089,
+    "their_traffic": 71141775,
+    "their_keywords": 46351524,
+    "type": "marketplace"
   },
   {
     "domain": "crateandbarrel.com",
-    "shared_keywords": 1760,
-    "their_traffic": 1800516,
-    "their_keywords": 506981,
-    "type": "competitor"
-  },
-  {
-    "domain": "framedestination.com",
-    "shared_keywords": 1760,
-    "their_traffic": 33667,
-    "their_keywords": 12673,
+    "shared_keywords": 2022,
+    "their_traffic": 1415365,
+    "their_keywords": 543055,
     "type": "competitor"
   },
   {
     "domain": "athome.com",
-    "shared_keywords": 1759,
-    "their_traffic": 2596275,
-    "their_keywords": 300914,
+    "shared_keywords": 2010,
+    "their_traffic": 2183140,
+    "their_keywords": 323424,
+    "type": "competitor"
+  },
+  {
+    "domain": "framedestination.com",
+    "shared_keywords": 1993,
+    "their_traffic": 26560,
+    "their_keywords": 13778,
+    "type": "competitor"
+  },
+  {
+    "domain": "frameology.com",
+    "shared_keywords": 1961,
+    "their_traffic": 39912,
+    "their_keywords": 9221,
     "type": "competitor"
   }
 ]
