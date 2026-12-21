@@ -47,14 +47,14 @@ multi photo frame,core - brand,high,,Not ranked,,False,98,,2026-12-21T21:50:40.4
 6x9 picture frame,size - small,medium,,Not ranked,,False,115,,2026-12-18T18:38:13.509148
 3x4 picture frame,size - small,medium,,Not ranked,,False,93,,2026-12-18T18:38:13.509150
 wallet size picture frame,size - small,medium,,Not ranked,,False,125,,2026-12-18T18:38:13.509152
-1x2 picture frame,size - small,low,,Not ranked,,False,84,,2026-12-15T11:26:06.732665
-2x6 picture frame,size - small,low,,Not ranked,,False,115,,2026-12-15T11:26:06.732676
-3x7 picture frame,size - small,low,,Not ranked,,False,109,,2026-12-15T11:26:06.732679
-4x10 picture frame,size - small,low,,Not ranked,,False,133,,2026-12-15T11:26:06.732682
-5x10 picture frame,size - small,low,,Not ranked,,False,98,,2026-12-15T11:26:06.732684
-5x20 picture frame,size - small,low,,Not ranked,,False,116,,2026-12-15T11:26:06.732686
-6x4 picture frame,size - small,low,,Not ranked,,False,105,,2026-12-15T11:26:06.732688
-7x5 picture frame,size - small,low,,Not ranked,,False,100,,2026-12-15T11:26:06.732697
+1x2 picture frame,size - small,low,,Not ranked,,False,115,,2026-12-21T22:10:54.838965
+2x6 picture frame,size - small,low,,Not ranked,,False,116,,2026-12-21T22:10:54.838973
+3x7 picture frame,size - small,low,,Not ranked,,False,104,,2026-12-21T22:10:54.838974
+4x10 picture frame,size - small,low,,Not ranked,,False,112,,2026-12-21T22:10:54.838976
+5x10 picture frame,size - small,low,,Not ranked,,False,114,,2026-12-21T22:10:54.838977
+5x20 picture frame,size - small,low,,Not ranked,,False,110,,2026-12-21T22:10:54.838979
+6x4 picture frame,size - small,low,21,#21,https://americanflat.com/collections/4-x-6-picture-frames?srsltid=AY6E9624rmcmFnU6d2LCio-w498YtfOJKOQQLFVbQNbYoupQEnPje4rM,False,111,,2026-12-21T22:10:54.838982
+7x5 picture frame,size - small,low,19,#19 Page 2,https://americanflat.com/collections/5-x-7-picture-frames?srsltid=AY6E963Kfd9DSLr6otVF8MCd4hEAOZMNunTN-gSFPU2TONKX0SjJIvF8,False,104,,2026-12-21T22:10:54.838990
 10x10 picture frame,size - square/medium,high,17,#17 Page 2,https://americanflat.com/collections/10x10-frames?srsltid=AY6E961z0Kw71Q2m3b4_1lmz5UiHVTT5fcXyq2KMbvVC1PaCBeVXHr5p,False,101,,2026-12-21T21:50:40.428606
 12x12 picture frame,size - square/medium,high,22,#22,https://americanflat.com/collections/12x12-frames?srsltid=AY6E960rDPbtg0-M7BsHrNcoDS6SYGsVOCnLp5oqKd634tK7-rBCX_Lf,False,112,,2026-12-21T21:50:40.428608
 8x8 picture frame,size - square/medium,medium,,Not ranked,,False,106,,2026-12-18T18:38:13.509153
@@ -90,10 +90,10 @@ wallet size picture frame,size - small,medium,,Not ranked,,False,125,,2026-12-18
 32x40 picture frame,size - extra large,medium,,Not ranked,,False,126,,2026-12-18T18:38:13.509198
 18x24 poster frame,size - extra large,medium,,Not ranked,,False,125,,2026-12-18T18:38:13.509200
 20x28 picture frame,size - extra large,medium,7,#7 ✅ Page 1,https://americanflat.com/collections/20x28-frames?srsltid=AY6E963SZbNM7enO3HbtL-zp4mt2do_jTEeDFme5fNImCpZT12jlJGOU,False,203,,2026-12-18T18:38:13.509203
-36x36 picture frame,size - extra large,low,,Not ranked,,False,97,,2026-12-15T11:26:06.732700
-30x30 picture frame,size - extra large,low,,Not ranked,,False,132,,2026-12-15T11:26:06.732702
-36x24 picture frame,size - extra large,low,,Not ranked,,False,88,,2026-12-15T11:26:06.732704
-48x36 picture frame,size - extra large,low,,Not ranked,,False,106,,2026-12-15T11:26:06.732706
+36x36 picture frame,size - extra large,low,,Not ranked,,False,118,,2026-12-21T22:10:54.838992
+30x30 picture frame,size - extra large,low,,Not ranked,,False,137,,2026-12-21T22:10:54.838993
+36x24 picture frame,size - extra large,low,24,#24,https://americanflat.com/collections/24x36-picture-frames?srsltid=AY6E962_G-JnJurv65A1SK8K3GZOips2iY6xb3Wt63aVbfjiGKo8LPeB,False,115,,2026-12-21T22:10:54.838995
+48x36 picture frame,size - extra large,low,,Not ranked,,False,127,,2026-12-21T22:10:54.838996
 odd size picture frames,size - odd/custom,medium,,Not ranked,,False,147,,2026-12-18T18:38:13.509204
 unusual size picture frames,size - odd/custom,medium,,Not ranked,,False,118,,2026-12-18T18:38:13.509206
 non standard picture frames,size - odd/custom,medium,,Not ranked,,False,75,,2026-12-18T18:38:13.509207
@@ -101,18 +101,18 @@ custom size picture frame,size - odd/custom,medium,,Not ranked,,False,131,,2026-
 odd shaped picture frames,size - odd/custom,medium,,Not ranked,,False,96,,2026-12-18T18:38:13.509211
 picture frame sizes chart,size - odd/custom,medium,,Not ranked,,False,116,,2026-12-18T18:38:13.509212
 7x9 picture frame,size - odd/custom,medium,,Not ranked,,False,107,,2026-12-18T18:38:13.509213
-6x7 picture frame,size - odd/custom,low,,Not ranked,,False,132,,2026-12-15T11:26:06.732708
-7x10 picture frame,size - odd/custom,low,,Not ranked,,False,103,,2026-12-15T11:26:06.732710
-8x9 picture frame,size - odd/custom,low,,Not ranked,,False,106,,2026-12-15T11:26:06.732712
-9x10 picture frame,size - odd/custom,low,,Not ranked,,False,81,,2026-12-15T11:26:06.732714
-10x14 picture frame,size - odd/custom,low,,Not ranked,,False,98,,2026-12-15T11:26:06.732716
-10x15 picture frame,size - odd/custom,low,,Not ranked,,False,117,,2026-12-15T11:26:06.732717
-11x16 picture frame,size - odd/custom,low,,Not ranked,,False,199,,2026-12-15T11:26:06.732719
-12x14 picture frame,size - odd/custom,low,,Not ranked,,False,104,,2026-12-15T11:26:06.732721
-13x19 picture frame,size - odd/custom,low,,Not ranked,,False,117,,2026-12-15T11:26:06.732723
-14x20 picture frame,size - odd/custom,low,,Not ranked,,False,113,,2026-12-15T11:26:06.732724
-15x19 picture frame,size - odd/custom,low,,Not ranked,,False,105,,2026-12-15T11:26:06.732726
-15x21 picture frame,size - odd/custom,low,,Not ranked,,False,118,,2026-12-15T11:26:06.732727
+6x7 picture frame,size - odd/custom,low,,Not ranked,,False,139,,2026-12-21T22:10:54.838998
+7x10 picture frame,size - odd/custom,low,,Not ranked,,False,116,,2026-12-21T22:10:54.838999
+8x9 picture frame,size - odd/custom,low,,Not ranked,,False,116,,2026-12-21T22:10:54.839000
+9x10 picture frame,size - odd/custom,low,,Not ranked,,False,221,,2026-12-21T22:10:54.839002
+10x14 picture frame,size - odd/custom,low,,Not ranked,,False,111,,2026-12-21T22:10:54.839003
+10x15 picture frame,size - odd/custom,low,,Not ranked,,False,111,,2026-12-21T22:10:54.839004
+11x16 picture frame,size - odd/custom,low,,Not ranked,,False,117,,2026-12-21T22:10:54.839005
+12x14 picture frame,size - odd/custom,low,,Not ranked,,False,112,,2026-12-21T22:10:54.839006
+13x19 picture frame,size - odd/custom,low,6,#6 ✅ Page 1,https://americanflat.com/collections/13x19-frames?srsltid=AY6E960JPn2nsNOmIuxwzJaSOpCJEWUQclKrvFDGuyP0ODkajVTAHR9h,False,116,,2026-12-21T22:10:54.839007
+14x20 picture frame,size - odd/custom,low,,Not ranked,,False,210,,2026-12-21T22:10:54.839009
+15x19 picture frame,size - odd/custom,low,,Not ranked,,False,133,,2026-12-21T22:10:54.839010
+15x21 picture frame,size - odd/custom,low,,Not ranked,,False,128,,2026-12-21T22:10:54.839011
 black picture frame,color/style,high,34,#34,https://americanflat.com/collections/black-picture-frames?srsltid=AY6E960GLmy4ku9TMoPB2_RBlpUOfkysGegzqZH0_6ayRWwMux4ZJ2k5,False,113,,2026-12-21T21:50:40.428628
 white picture frame,color/style,high,26,#26,https://americanflat.com/collections/white-picture-frames?srsltid=AY6E961j9qT93ojod3hONTSe_2R0oN2Vk_GyjBIUPAEGSjJ02R13WesL,False,105,,2026-12-21T21:50:40.428630
 gold picture frame,color/style,high,5,#5 ✅ Page 1,https://americanflat.com/collections/gold-picture-frames?srsltid=AY6E961RUjJJBXW9o_tPVoN-WiTON_KpLL9OgTDWFPl3PzUWR9sXqTqd,False,98,,2026-12-21T21:50:40.428632
@@ -137,15 +137,15 @@ copper picture frame,color/style,medium,,Not ranked,,False,125,,2026-12-18T18:38
 antique gold picture frame,color/style,medium,,Not ranked,,False,113,,2026-12-18T18:38:13.509230
 brushed gold picture frame,color/style,medium,,Not ranked,,False,122,,2026-12-18T18:38:13.509231
 matte black picture frame,color/style,medium,,Not ranked,,False,117,,2026-12-18T18:38:13.509233
-glossy picture frame,color/style,low,,Not ranked,,False,99,,2026-12-15T11:26:06.732729
+glossy picture frame,color/style,low,25,#25,https://americanflat.com/collections/picture-frames?srsltid=AY6E960TpcqWUFmIzOoL3R6ReJX-5wNTnPtd0dAF32Ms8DryqBuPZjX0,False,110,,2026-12-21T22:10:54.839013
 acrylic picture frame,material,high,16,#16 Page 2,https://americanflat.com/products/americanflat-acrylic-picture-frame?srsltid=AY6E9629lmnkF35XHv9widMWhdGtbGjxLNZX9TLVzzezBK837QyIsbgX,False,129,,2026-12-21T21:50:40.428650
 plastic picture frame,material,medium,,Not ranked,,False,119,,2026-12-18T18:38:13.509234
 metal picture frame,material,medium,,Not ranked,,False,124,,2026-12-18T18:38:13.509236
 aluminum picture frame,material,medium,,Not ranked,,False,105,,2026-12-18T18:38:13.509237
-lucite picture frame,material,low,,Not ranked,,False,122,,2026-12-15T11:26:06.732731
-resin picture frame,material,low,,Not ranked,,False,100,,2026-12-15T11:26:06.732733
-leather picture frame,material,low,,Not ranked,,False,100,,2026-12-15T11:26:06.732735
-velvet picture frame,material,low,,Not ranked,,False,97,,2026-12-15T11:26:06.732737
+lucite picture frame,material,low,,Not ranked,,False,110,,2026-12-21T22:10:54.839014
+resin picture frame,material,low,,Not ranked,,False,125,,2026-12-21T22:10:54.839015
+leather picture frame,material,low,,Not ranked,,False,111,,2026-12-21T22:10:54.839017
+velvet picture frame,material,low,,Not ranked,,False,132,,2026-12-21T22:10:54.839018
 gallery wall kit,gallery wall,high,11,#11 Page 2,https://americanflat.com/collections/gallery-wall-frame-set?srsltid=AY6E960_YbdiAP2Olec7w_wNnnDOLYTHFgZJVchnxcj3njNtDuutD-1d,False,102,,2026-12-21T21:50:40.428652
 gallery wall ideas,gallery wall,high,,Not ranked,,False,90,,2026-12-21T21:50:40.428654
 gallery wall frames set,gallery wall,high,11,#11 Page 2,https://americanflat.com/collections/gallery-wall-frame-set?srsltid=AY6E961w4YuQT1h0_nrrwiGkXCsScOw9owGLLDPPtJ9AadH8Z37F-aHM,False,136,,2026-12-21T21:50:40.428656
@@ -171,7 +171,7 @@ gallery wall 4 frames,gallery wall,medium,,Not ranked,,False,117,,2026-12-18T18:
 gallery wall 6 frames,gallery wall,medium,14,#14 Page 2,https://americanflat.com/collections/gallery-wall-frame-set?srsltid=AY6E9627w1NnJYdV20LVNLwEwpYuMb7P-k9f65AXcv_UqJDrTocmpAc2,False,197,,2026-12-18T18:38:13.509253
 gallery wall 8 frames,gallery wall,medium,,Not ranked,,False,119,,2026-12-18T18:38:13.509255
 gallery wall 10 frames,gallery wall,medium,13,#13 Page 2,https://americanflat.com/collections/gallery-wall-frame-set?srsltid=AY6E9635t22OfVOXrgl2EtyoaK7rTeCnFIf2diytEU4yQNRiWdrNyYJ2,False,192,,2026-12-18T18:38:13.509257
-buy wall art frames,gallery wall,low,,Not ranked,,False,97,,2026-12-15T11:26:06.732738
+buy wall art frames,gallery wall,low,18,#18 Page 2,https://americanflat.com/collections/gallery-wall-frame-set?srsltid=AY6E963X1fXfze0LbygWdwpj50pmO5wrnJz-Gv5cLhNXXVubGQJYC94l,False,109,,2026-12-21T22:10:54.839020
 picture frame set of 3,multi-pack/sets,high,14,#14 Page 2,https://americanflat.com/collections/gallery-wall-frame-set?srsltid=AY6E963S_L4EOCI-ozds355PpgNWDrdxsE5tRtORMCruPPMVNlUbJBWT,False,119,,2026-12-21T21:50:40.428675
 picture frame set of 4,multi-pack/sets,high,,Not ranked,,False,123,,2026-12-21T21:50:40.428677
 picture frame set of 5,multi-pack/sets,high,,Not ranked,,False,95,,2026-12-21T21:50:40.428679
@@ -351,13 +351,13 @@ what size frame for 8x10 print,educational,high,12,#12 Page 2,https://americanfl
 what size frame for 11x14 print,educational,high,4,#4 ✅ Page 1,https://americanflat.com/blogs/americanflat-blog/how-to-pick-the-right-frame-size-for-11x14-prints?srsltid=AY6E962axUfYtfMSo1EAfzWegyzvG8A_-3bAJON87tKG7-WdWBmiR_Zn,False,77,,2026-12-21T21:50:40.428823
 picture frame mat sizes,educational,medium,,Not ranked,,False,109,,2026-12-18T18:38:13.509403
 how to choose picture frame,educational,medium,,Not ranked,,False,84,,2026-12-18T18:38:13.509404
-frame vs no frame wall art,educational,low,,Not ranked,,False,70,,2026-12-15T11:26:06.732740
+frame vs no frame wall art,educational,low,,Not ranked,,False,85,,2026-12-21T22:10:54.839021
 how to style gallery wall,educational,medium,,Not ranked,,False,61,,2026-12-18T18:38:13.509406
 gallery wall ideas for living room,educational,medium,,Not ranked,,False,113,,2026-12-18T18:38:13.509408
 gallery wall ideas for bedroom,educational,medium,,Not ranked,,False,118,,2026-12-18T18:38:13.509409
 how to hang frames without nails,educational,medium,,Not ranked,,False,86,,2026-12-18T18:38:13.509411
-picture frame spacing guide,educational,low,,Not ranked,,False,93,,2026-12-15T11:26:06.732742
-picture frame mounting hardware,educational,low,,Not ranked,,False,134,,2026-12-15T11:26:06.732743
+picture frame spacing guide,educational,low,,Not ranked,,False,89,,2026-12-21T22:10:54.839022
+picture frame mounting hardware,educational,low,,Not ranked,,False,112,,2026-12-21T22:10:54.839023
 4x6 frame,size - standard,high,10,#10 ✅ Page 1,https://americanflat.com/collections/4-x-6-picture-frames?srsltid=AY6E963yFrauY8RodHPNNpTMX3YeFd33J0tRGaNaEDBvegYzWd1TzLij,False,201,,2026-12-21T21:50:40.428825
 5x7 frame,size - standard,high,13,#13 Page 2,https://americanflat.com/collections/5-x-7-picture-frames?srsltid=AY6E961CD4fEce3pbFGs5illCnEylx7yyqUfVxNla8-Zs8Guv_oUXSzh,False,196,,2026-12-21T21:50:40.428827
 8x10 frame,size - standard,high,6,#6 ✅ Page 1,https://americanflat.com/collections/8x10-picture-frames?srsltid=AY6E960JSIjEFxuzsHWf-7CbDbp_v__c2S6lYIKP3VzyRnpLQkhy6Wug,False,195,,2026-12-21T21:50:40.428829
@@ -403,8 +403,8 @@ picture frame mounting hardware,educational,low,,Not ranked,,False,134,,2026-12-
 8x10 light wood picture frame,size - standard,medium,,Not ranked,,False,183,,2026-12-18T18:38:13.509439
 11x14 light wood picture frame,size - standard,medium,,Not ranked,,False,216,,2026-12-18T18:38:13.509441
 16x20 light wood picture frame,size - standard,medium,,Not ranked,,False,116,,2026-12-18T18:38:13.509442
-panoramic frame,size - odd/custom,low,,Not ranked,,False,178,,2026-12-15T11:26:06.732745
-vertical 8x10 frame,size - odd/custom,low,,Not ranked,,False,99,,2026-12-15T11:26:06.732747
+panoramic frame,size - odd/custom,low,,Not ranked,,False,102,,2026-12-21T22:10:54.839024
+vertical 8x10 frame,size - odd/custom,low,,Not ranked,,False,129,,2026-12-21T22:10:54.839025
 A4 picture frame,size - metric,medium,,Not ranked,,False,114,,2026-12-18T18:38:13.509444
 A4 frame,size - metric,medium,,Not ranked,,False,91,,2026-12-18T18:38:13.509445
 A3 picture frame,size - metric,medium,,Not ranked,,False,104,,2026-12-18T18:38:13.509447
