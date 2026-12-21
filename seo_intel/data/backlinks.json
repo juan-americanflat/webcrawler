@@ -3,33 +3,33 @@
     {
       "domain": "americanflat.com",
       "rank": 347,
-      "backlinks": 3807,
-      "referring_domains": 494,
-      "referring_main_domains": 470,
+      "backlinks": 3706,
+      "referring_domains": 437,
+      "referring_main_domains": 425,
       "is_target": true
     },
     {
       "domain": "michaels.com",
-      "rank": 476,
-      "backlinks": 757778,
-      "referring_domains": 57529,
-      "referring_main_domains": 54200,
+      "rank": 477,
+      "backlinks": 768250,
+      "referring_domains": 57746,
+      "referring_main_domains": 54389,
       "is_target": false
     },
     {
       "domain": "arttoframe.com",
       "rank": 285,
-      "backlinks": 7010,
-      "referring_domains": 1390,
-      "referring_main_domains": 1211,
+      "backlinks": 6942,
+      "referring_domains": 1326,
+      "referring_main_domains": 1160,
       "is_target": false
     },
     {
       "domain": "modernmemorydesign.com",
       "rank": 213,
-      "backlinks": 2223,
-      "referring_domains": 519,
-      "referring_main_domains": 454,
+      "backlinks": 2163,
+      "referring_domains": 464,
+      "referring_main_domains": 411,
       "is_target": false
     }
   ],
@@ -49,7 +49,7 @@
     {
       "domain": "delilah.com",
       "rank": 148,
-      "backlinks": 19,
+      "backlinks": 21,
       "first_seen": "2026-11-29"
     },
     {
@@ -75,6 +75,12 @@
       "rank": 68,
       "backlinks": 2,
       "first_seen": "2024-06-15"
+    },
+    {
+      "domain": "kaysfinds.blog",
+      "rank": 65,
+      "backlinks": 4,
+      "first_seen": "2026-12-16"
     },
     {
       "domain": "loopabroad.com",
@@ -123,6 +129,12 @@
       "rank": 44,
       "backlinks": 4,
       "first_seen": "2026-06-18"
+    },
+    {
+      "domain": "dwellbudget.com",
+      "rank": 40,
+      "backlinks": 10,
+      "first_seen": "2026-12-19"
     },
     {
       "domain": "cbinsights.com",
@@ -321,18 +333,6 @@
       "rank": 7,
       "backlinks": 1,
       "first_seen": "2024-02-26"
-    },
-    {
-      "domain": "themommymess.com",
-      "rank": 7,
-      "backlinks": 1,
-      "first_seen": "2024-02-20"
-    },
-    {
-      "domain": "morningsonmacedonia.com",
-      "rank": 2,
-      "backlinks": 5,
-      "first_seen": "2021-10-25"
     }
   ],
   "anchors": [
@@ -343,8 +343,8 @@
     },
     {
       "anchor": "americanflat.com",
-      "backlinks": 264,
-      "referring_domains": 58
+      "backlinks": 210,
+      "referring_domains": 61
     },
     {
       "anchor": "here",
@@ -353,28 +353,18 @@
     },
     {
       "anchor": "Americanflat",
-      "backlinks": 91,
-      "referring_domains": 37
+      "backlinks": 89,
+      "referring_domains": 38
     },
     {
       "anchor": "americanflat",
-      "backlinks": 67,
-      "referring_domains": 64
+      "backlinks": 68,
+      "referring_domains": 65
     },
     {
       "anchor": "View",
       "backlinks": 38,
       "referring_domains": 1
-    },
-    {
-      "anchor": "High Quality Dofollow Backlinks DA 50 PA 40 Premium PBN Network Service americanflat.com Rank First Page Google Fast SEO Link Building Buy Backlinks Online Cheap",
-      "backlinks": 35,
-      "referring_domains": 35
-    },
-    {
-      "anchor": "Reliable Guest Post Service to Strengthen Your Link Profile. Strengthen Website Reputation, and Grow Your Business Online.",
-      "backlinks": 32,
-      "referring_domains": 32
     },
     {
       "anchor": "Visit official website ↗",
@@ -392,14 +382,14 @@
       "referring_domains": 2
     },
     {
+      "anchor": "Fleecy Sherpa Blanket",
+      "backlinks": 19,
+      "referring_domains": 1
+    },
+    {
       "anchor": "Website",
       "backlinks": 18,
       "referring_domains": 6
-    },
-    {
-      "anchor": "Fleecy Sherpa Blanket",
-      "backlinks": 17,
-      "referring_domains": 1
     },
     {
       "anchor": "Contact Us",
@@ -435,6 +425,16 @@
       "anchor": "www.americanflat.com",
       "backlinks": 11,
       "referring_domains": 8
+    },
+    {
+      "anchor": "LEARN MORE",
+      "backlinks": 10,
+      "referring_domains": 2
+    },
+    {
+      "anchor": "https://www.americanflat.com",
+      "backlinks": 9,
+      "referring_domains": 2
     }
   ],
   "history": [
@@ -537,10 +537,76 @@
   ],
   "gained": [
     {
-      "domain": "seoandbacklinks.store",
+      "domain": "best-value-seo-service.com",
       "rank": 0,
       "backlinks": 1,
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-21"
+    },
+    {
+      "domain": "grandmashousediy.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-20"
+    },
+    {
+      "domain": "quero.party",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-20"
+    },
+    {
+      "domain": "couponreals.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-20"
+    },
+    {
+      "domain": "dwellbudget.com",
+      "rank": 40,
+      "backlinks": 10,
+      "first_seen": "2026-12-19"
+    },
+    {
+      "domain": "seosmalltool.info",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-17"
+    },
+    {
+      "domain": "mareliberum.dev",
+      "rank": 0,
+      "backlinks": 3,
+      "first_seen": "2026-12-17"
+    },
+    {
+      "domain": "measuringtape.app",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-17"
+    },
+    {
+      "domain": "homescouty.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-17"
+    },
+    {
+      "domain": "kaysfinds.blog",
+      "rank": 65,
+      "backlinks": 4,
+      "first_seen": "2026-12-16"
+    },
+    {
+      "domain": "draftcountdown.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-16"
+    },
+    {
+      "domain": "adventuresfrugalmom.com",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-16"
     },
     {
       "domain": "paperorb.com",
@@ -611,7 +677,7 @@
     {
       "domain": "robuta.com",
       "rank": 0,
-      "backlinks": 1,
+      "backlinks": 2,
       "first_seen": "2026-12-11"
     },
     {
@@ -619,80 +685,38 @@
       "rank": 7,
       "backlinks": 1,
       "first_seen": "2026-12-11"
-    },
-    {
-      "domain": "mareliberum.dev",
-      "rank": 0,
-      "backlinks": 3,
-      "first_seen": "2026-12-10"
-    },
-    {
-      "domain": "grandmagazine.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-10"
-    },
-    {
-      "domain": "newzire.co.uk",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-10"
-    },
-    {
-      "domain": "leaptimes.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-10"
-    },
-    {
-      "domain": "onshopify.com",
-      "rank": 0,
-      "backlinks": 2,
-      "first_seen": "2026-12-10"
-    },
-    {
-      "domain": "totoonepick.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-09"
-    },
-    {
-      "domain": "lawyersrules.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-09"
-    },
-    {
-      "domain": "allforfashiondesign.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-09"
-    },
-    {
-      "domain": "jobassist.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-09"
-    },
-    {
-      "domain": "glamourtribune.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-09"
-    },
-    {
-      "domain": "moaa.org",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-08"
     }
   ],
   "lost": [
     {
       "domain": "tscentral.com",
       "rank": 0,
-      "backlinks": 15,
-      "lost_date": "2026-12-13"
+      "backlinks": 46,
+      "lost_date": "2026-12-21"
+    },
+    {
+      "domain": "yukai.uk",
+      "rank": 0,
+      "backlinks": 5,
+      "lost_date": "2026-12-19"
+    },
+    {
+      "domain": "vdshowcase.com",
+      "rank": 0,
+      "backlinks": 1,
+      "lost_date": "2026-12-18"
+    },
+    {
+      "domain": "mareliberum.dev",
+      "rank": 0,
+      "backlinks": 3,
+      "lost_date": "2026-12-17"
+    },
+    {
+      "domain": "architectcommerce.com",
+      "rank": 0,
+      "backlinks": 7,
+      "lost_date": "2026-12-16"
     },
     {
       "domain": "cafelab.eu",
@@ -719,12 +743,6 @@
       "lost_date": "2026-11-29"
     },
     {
-      "domain": "mareliberum.dev",
-      "rank": 0,
-      "backlinks": 1,
-      "lost_date": "2026-11-28"
-    },
-    {
       "domain": "followmystep.com",
       "rank": 0,
       "backlinks": 1,
@@ -734,12 +752,6 @@
       "domain": "loopabroad.com",
       "rank": 0,
       "backlinks": 3,
-      "lost_date": "2026-11-15"
-    },
-    {
-      "domain": "yukai.uk",
-      "rank": 0,
-      "backlinks": 4,
       "lost_date": "2026-11-15"
     },
     {
@@ -825,19 +837,7 @@
       "rank": 0,
       "backlinks": 1,
       "lost_date": "2026-09-02"
-    },
-    {
-      "domain": "quero.party",
-      "rank": 0,
-      "backlinks": 2,
-      "lost_date": "2026-08-30"
-    },
-    {
-      "domain": "kristiangallagher.com",
-      "rank": 0,
-      "backlinks": 1,
-      "lost_date": "2026-08-20"
     }
   ],
-  "generated_at": "2026-12-15T11:17:20+00:00"
+  "generated_at": "2026-12-21T21:59:16+00:00"
 }
