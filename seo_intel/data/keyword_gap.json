@@ -1,5 +1,13 @@
 {
-  "michaels.com": [],
+  "michaels.com": [
+    {
+      "keyword": "canvases",
+      "search_volume": 24900000,
+      "their_position": 6,
+      "our_position": null,
+      "their_url": "https://www.michaels.com/shop/art-supplies/artist-canvas"
+    }
+  ],
   "arttoframe.com": [
     {
       "keyword": "picture framer",
@@ -9,16 +17,16 @@
       "their_url": "https://www.arttoframe.com/"
     },
     {
-      "keyword": "pictures with frames",
+      "keyword": "frames and pictures",
       "search_volume": 165000,
-      "their_position": 9,
+      "their_position": 6,
       "our_position": null,
       "their_url": "https://www.arttoframe.com/picture-frames"
     },
     {
-      "keyword": "frames and pictures",
+      "keyword": "pictures with frames",
       "search_volume": 165000,
-      "their_position": 6,
+      "their_position": 9,
       "our_position": null,
       "their_url": "https://www.arttoframe.com/picture-frames"
     },
@@ -37,11 +45,25 @@
       "their_url": "https://www.arttoframe.com/shadowbox-frames"
     },
     {
-      "keyword": "24 by 36 picture frame",
+      "keyword": "frame for 24x36",
       "search_volume": 40500,
-      "their_position": 6,
+      "their_position": 2,
       "our_position": null,
       "their_url": "https://www.arttoframe.com/24x36_picture_frames"
+    },
+    {
+      "keyword": "16x20 frame",
+      "search_volume": 40500,
+      "their_position": 4,
+      "our_position": null,
+      "their_url": "https://www.arttoframe.com/16x20_picture_frames"
+    },
+    {
+      "keyword": "16x 20 frame",
+      "search_volume": 40500,
+      "their_position": 3,
+      "our_position": null,
+      "their_url": "https://www.arttoframe.com/16x20_picture_frames"
     },
     {
       "keyword": "frames for 16x20",
@@ -63,6 +85,13 @@
       "their_position": 6,
       "our_position": null,
       "their_url": "https://www.arttoframe.com/24x36_picture_frames"
+    },
+    {
+      "keyword": "picture frames 16x20",
+      "search_volume": 40500,
+      "their_position": 5,
+      "our_position": null,
+      "their_url": "https://www.arttoframe.com/16x20_picture_frames"
     },
     {
       "keyword": "art frame shop near me",
@@ -93,13 +122,6 @@
       "their_url": "https://www.arttoframe.com/16x20_picture_frames"
     },
     {
-      "keyword": "picture frames 36 x 24",
-      "search_volume": 40500,
-      "their_position": 5,
-      "our_position": null,
-      "their_url": "https://www.arttoframe.com/24x36_picture_frames"
-    },
-    {
       "keyword": "24 x 36 frame",
       "search_volume": 40500,
       "their_position": 5,
@@ -107,16 +129,23 @@
       "their_url": "https://www.arttoframe.com/24x36_picture_frames"
     },
     {
-      "keyword": "frame 16 x 20",
+      "keyword": "picture frames 36 x 24",
       "search_volume": 40500,
-      "their_position": 10,
+      "their_position": 5,
       "our_position": null,
-      "their_url": "https://www.arttoframe.com/16x20_picture_frames"
+      "their_url": "https://www.arttoframe.com/24x36_picture_frames"
     },
     {
       "keyword": "picture frame 20x16",
       "search_volume": 40500,
       "their_position": 3,
+      "our_position": null,
+      "their_url": "https://www.arttoframe.com/16x20_picture_frames"
+    },
+    {
+      "keyword": "frame 16 x 20",
+      "search_volume": 40500,
+      "their_position": 10,
       "our_position": null,
       "their_url": "https://www.arttoframe.com/16x20_picture_frames"
     },
@@ -149,13 +178,6 @@
       "their_url": "https://www.arttoframe.com/16x20_picture_frames"
     },
     {
-      "keyword": "picture frames for 16x20",
-      "search_volume": 40500,
-      "their_position": 5,
-      "our_position": null,
-      "their_url": "https://www.arttoframe.com/16x20_picture_frames"
-    },
-    {
       "keyword": "frames for 16 x 20",
       "search_volume": 40500,
       "their_position": 6,
@@ -163,11 +185,11 @@
       "their_url": "https://www.arttoframe.com/16x20_picture_frames"
     },
     {
-      "keyword": "24x36 in frame",
+      "keyword": "picture frames for 16x20",
       "search_volume": 40500,
-      "their_position": 3,
+      "their_position": 5,
       "our_position": null,
-      "their_url": "https://www.arttoframe.com/24x36_picture_frames"
+      "their_url": "https://www.arttoframe.com/16x20_picture_frames"
     },
     {
       "keyword": "frame 24x36",
@@ -177,25 +199,18 @@
       "their_url": "https://www.arttoframe.com/24x36_picture_frames"
     },
     {
-      "keyword": "frame for 24x36",
+      "keyword": "24x36 in frame",
       "search_volume": 40500,
-      "their_position": 2,
+      "their_position": 3,
       "our_position": null,
       "their_url": "https://www.arttoframe.com/24x36_picture_frames"
     },
     {
-      "keyword": "16x20 frame",
+      "keyword": "24 by 36 picture frame",
       "search_volume": 40500,
-      "their_position": 4,
+      "their_position": 6,
       "our_position": null,
-      "their_url": "https://www.arttoframe.com/16x20_picture_frames"
-    },
-    {
-      "keyword": "16x 20 frame",
-      "search_volume": 40500,
-      "their_position": 3,
-      "our_position": null,
-      "their_url": "https://www.arttoframe.com/16x20_picture_frames"
+      "their_url": "https://www.arttoframe.com/24x36_picture_frames"
     },
     {
       "keyword": "8x10 frames",
@@ -247,25 +262,18 @@
       "their_url": "https://www.arttoframe.com/18x24_picture_frames"
     },
     {
-      "keyword": "shadow box picture frame",
-      "search_volume": 33100,
-      "their_position": 9,
-      "our_position": null,
-      "their_url": "https://www.arttoframe.com/shadowbox-frames"
-    },
-    {
-      "keyword": "8x 10 frame",
-      "search_volume": 33100,
-      "their_position": 6,
-      "our_position": null,
-      "their_url": "https://www.arttoframe.com/8x10_picture_frames"
-    },
-    {
       "keyword": "frames for samsung tvs",
       "search_volume": 33100,
       "their_position": 11,
       "our_position": null,
       "their_url": "https://www.arttoframe.com/Samsung_Frame_TV/43_inch"
+    },
+    {
+      "keyword": "shadow box picture frame",
+      "search_volume": 33100,
+      "their_position": 9,
+      "our_position": null,
+      "their_url": "https://www.arttoframe.com/shadowbox-frames"
     },
     {
       "keyword": "pictures framed near me",
@@ -289,25 +297,18 @@
       "their_url": "https://www.arttoframe.com/shadowbox-frames"
     },
     {
+      "keyword": "12 x 16 frame",
+      "search_volume": 27100,
+      "their_position": 7,
+      "our_position": null,
+      "their_url": "https://www.arttoframe.com/12x16_picture_frames"
+    },
+    {
       "keyword": "frames diploma",
       "search_volume": 27100,
       "their_position": 16,
       "our_position": null,
       "their_url": "https://www.arttoframe.com/diploma-frame"
-    },
-    {
-      "keyword": "frames for 24x36 poster",
-      "search_volume": 22200,
-      "their_position": 2,
-      "our_position": null,
-      "their_url": "https://www.arttoframe.com/24x36_picture_frames"
-    },
-    {
-      "keyword": "24x36 poster frames",
-      "search_volume": 22200,
-      "their_position": 3,
-      "our_position": null,
-      "their_url": "https://www.arttoframe.com/24x36_picture_frames"
     },
     {
       "keyword": "36x24 poster frame",
@@ -345,6 +346,20 @@
       "their_url": "https://www.arttoframe.com/24x36_picture_frames"
     },
     {
+      "keyword": "frames for 24x36 poster",
+      "search_volume": 22200,
+      "their_position": 2,
+      "our_position": null,
+      "their_url": "https://www.arttoframe.com/24x36_picture_frames"
+    },
+    {
+      "keyword": "24x36 poster frames",
+      "search_volume": 22200,
+      "their_position": 3,
+      "our_position": null,
+      "their_url": "https://www.arttoframe.com/24x36_picture_frames"
+    },
+    {
       "keyword": "customizable frames",
       "search_volume": 18100,
       "their_position": 4,
@@ -354,7 +369,7 @@
     {
       "keyword": "custom frames",
       "search_volume": 18100,
-      "their_position": 8,
+      "their_position": 14,
       "our_position": null,
       "their_url": "https://www.arttoframe.com/"
     },
@@ -387,18 +402,18 @@
       "their_url": "https://www.arttoframe.com/"
     },
     {
-      "keyword": "picture frames 12 x 16",
-      "search_volume": 18100,
-      "their_position": 3,
+      "keyword": "custom made picture frames",
+      "search_volume": 14800,
+      "their_position": 13,
       "our_position": null,
-      "their_url": "https://www.arttoframe.com/12x16_picture_frames"
+      "their_url": "https://www.arttoframe.com/"
     },
     {
-      "keyword": "puzzle into picture",
+      "keyword": "custom picture framer",
       "search_volume": 14800,
-      "their_position": 8,
+      "their_position": 11,
       "our_position": null,
-      "their_url": "https://www.arttoframe.com/puzzle_frames"
+      "their_url": "https://www.arttoframe.com/"
     },
     {
       "keyword": "samsung frame frames",
@@ -413,13 +428,6 @@
       "their_position": 10,
       "our_position": null,
       "their_url": "https://www.arttoframe.com/"
-    },
-    {
-      "keyword": "8.5 x 11 picture frames",
-      "search_volume": 14800,
-      "their_position": 2,
-      "our_position": null,
-      "their_url": "https://www.arttoframe.com/8.5x11_picture_frames"
     }
   ],
   "modernmemorydesign.com": [
@@ -473,6 +481,13 @@
       "their_url": "https://www.modernmemorydesign.com/blogs/news/common-frame-sizes-the-2026-guide-to-standard-picture-dimensions"
     },
     {
+      "keyword": "metallic frame",
+      "search_volume": 12100,
+      "their_position": 11,
+      "our_position": null,
+      "their_url": "https://www.modernmemorydesign.com/collections/metallic-picture-frames"
+    },
+    {
       "keyword": "big picture frames",
       "search_volume": 12100,
       "their_position": 15,
@@ -487,22 +502,8 @@
       "their_url": "https://www.modernmemorydesign.com/collections/custom-tv-frames-stylish-picture-frames-for-samsung-and-flat-screen-tvs"
     },
     {
-      "keyword": "metallic frame",
-      "search_volume": 9900,
-      "their_position": 11,
-      "our_position": null,
-      "their_url": "https://www.modernmemorydesign.com/collections/metallic-picture-frames"
-    },
-    {
-      "keyword": "24 x 16 inches frame",
-      "search_volume": 8100,
-      "their_position": 19,
-      "our_position": null,
-      "their_url": "https://www.modernmemorydesign.com/products/24x16-picture-frame-black-24x16-frame-24-x-16-poster-frames-24-x-16"
-    },
-    {
       "keyword": "photo frame 8 x 6",
-      "search_volume": 8100,
+      "search_volume": 9900,
       "their_position": 16,
       "our_position": null,
       "their_url": "https://www.modernmemorydesign.com/products/8x6-picture-frame-black-8x6-frame-8-x-6-poster-frames-8-x-6"
@@ -522,13 +523,6 @@
       "their_url": "https://www.modernmemorydesign.com/collections/16x24-picture-frames-gallery-wall-16-x-24-poster-frame"
     },
     {
-      "keyword": "40 x 30 poster frame",
-      "search_volume": 8100,
-      "their_position": 19,
-      "our_position": null,
-      "their_url": "https://www.modernmemorydesign.com/products/40x30-picture-frame-black-40x30-frame-40-x-30-inch-poster-frames-40-x-30-1"
-    },
-    {
       "keyword": "24 x 16 frame",
       "search_volume": 8100,
       "their_position": 13,
@@ -536,11 +530,11 @@
       "their_url": "https://www.modernmemorydesign.com/products/24x16-picture-frame-black-24x16-frame-24-x-16-inch-poster-frames-24-x-16"
     },
     {
-      "keyword": "24x16 picture frame",
+      "keyword": "40 x 30 poster frame",
       "search_volume": 8100,
-      "their_position": 18,
+      "their_position": 19,
       "our_position": null,
-      "their_url": "https://www.modernmemorydesign.com/products/modern-24x16-picture-frame-gold-24x16-frame-24-x-16-poster-frames-24-x-16"
+      "their_url": "https://www.modernmemorydesign.com/products/40x30-picture-frame-black-40x30-frame-40-x-30-inch-poster-frames-40-x-30-1"
     },
     {
       "keyword": "16 x 24 photo frame",
@@ -550,11 +544,25 @@
       "their_url": "https://www.modernmemorydesign.com/collections/16x24-picture-frames-gallery-wall-16-x-24-poster-frame"
     },
     {
+      "keyword": "24x16 picture frame",
+      "search_volume": 8100,
+      "their_position": 18,
+      "our_position": null,
+      "their_url": "https://www.modernmemorydesign.com/products/modern-24x16-picture-frame-gold-24x16-frame-24-x-16-poster-frames-24-x-16"
+    },
+    {
       "keyword": "24x16 frame",
       "search_volume": 8100,
       "their_position": 15,
       "our_position": null,
       "their_url": "https://www.modernmemorydesign.com/products/24x16-picture-frame-black-24x16-frame-24-x-16-poster-frames-24-x-16"
+    },
+    {
+      "keyword": "24 x 16 picture frame",
+      "search_volume": 8100,
+      "their_position": 18,
+      "our_position": null,
+      "their_url": "https://www.modernmemorydesign.com/collections/16x24-picture-frames-gallery-wall-16-x-24-poster-frame"
     },
     {
       "keyword": "16 by 24 photo frame",
@@ -564,11 +572,18 @@
       "their_url": "https://www.modernmemorydesign.com/collections/16x24-picture-frames-gallery-wall-16-x-24-poster-frame"
     },
     {
-      "keyword": "24 x 16 picture frame",
+      "keyword": "24 x 16 inches frame",
       "search_volume": 8100,
-      "their_position": 18,
+      "their_position": 19,
       "our_position": null,
-      "their_url": "https://www.modernmemorydesign.com/collections/16x24-picture-frames-gallery-wall-16-x-24-poster-frame"
+      "their_url": "https://www.modernmemorydesign.com/products/24x16-picture-frame-black-24x16-frame-24-x-16-poster-frames-24-x-16"
+    },
+    {
+      "keyword": "22.375 x 34 poster frame",
+      "search_volume": 6600,
+      "their_position": 10,
+      "our_position": null,
+      "their_url": "https://www.modernmemorydesign.com/products/22-375x34-picture-frame-black-wood-22-375-x-34-frame-poster-34x22-375"
     },
     {
       "keyword": "24 x 20 frames",
@@ -583,13 +598,6 @@
       "their_position": 17,
       "our_position": null,
       "their_url": "https://www.modernmemorydesign.com/products/20x28-frame-black-wood-20x28-picture-frame-20-x-28-poster-frames-20-by-28-1"
-    },
-    {
-      "keyword": "22.375 x 34 poster frame",
-      "search_volume": 6600,
-      "their_position": 10,
-      "our_position": null,
-      "their_url": "https://www.modernmemorydesign.com/products/22-375x34-picture-frame-black-wood-22-375-x-34-frame-poster-34x22-375"
     },
     {
       "keyword": "22.375x34 poster frame",

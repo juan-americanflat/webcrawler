@@ -3,33 +3,33 @@
     {
       "domain": "americanflat.com",
       "rank": 347,
-      "backlinks": 3706,
-      "referring_domains": 437,
-      "referring_main_domains": 425,
+      "backlinks": 3730,
+      "referring_domains": 440,
+      "referring_main_domains": 428,
       "is_target": true
     },
     {
       "domain": "michaels.com",
       "rank": 477,
-      "backlinks": 768250,
-      "referring_domains": 57746,
-      "referring_main_domains": 54389,
+      "backlinks": 781612,
+      "referring_domains": 58051,
+      "referring_main_domains": 54685,
       "is_target": false
     },
     {
       "domain": "arttoframe.com",
       "rank": 285,
-      "backlinks": 6942,
-      "referring_domains": 1326,
-      "referring_main_domains": 1160,
+      "backlinks": 7339,
+      "referring_domains": 1332,
+      "referring_main_domains": 1166,
       "is_target": false
     },
     {
       "domain": "modernmemorydesign.com",
-      "rank": 213,
-      "backlinks": 2163,
-      "referring_domains": 464,
-      "referring_main_domains": 411,
+      "rank": 214,
+      "backlinks": 2190,
+      "referring_domains": 467,
+      "referring_main_domains": 414,
       "is_target": false
     }
   ],
@@ -48,8 +48,8 @@
     },
     {
       "domain": "delilah.com",
-      "rank": 148,
-      "backlinks": 21,
+      "rank": 149,
+      "backlinks": 34,
       "first_seen": "2026-11-29"
     },
     {
@@ -93,6 +93,12 @@
       "rank": 56,
       "backlinks": 38,
       "first_seen": "2026-10-09"
+    },
+    {
+      "domain": "awardcomb.com",
+      "rank": 51,
+      "backlinks": 8,
+      "first_seen": "2026-12-28"
     },
     {
       "domain": "framesonthewall.com",
@@ -165,6 +171,12 @@
       "rank": 25,
       "backlinks": 2,
       "first_seen": "2026-11-26"
+    },
+    {
+      "domain": "ify.directory",
+      "rank": 23,
+      "backlinks": 1,
+      "first_seen": "2026-12-22"
     },
     {
       "domain": "ecofriendlylink.com",
@@ -321,18 +333,6 @@
       "rank": 7,
       "backlinks": 1,
       "first_seen": "2024-06-11"
-    },
-    {
-      "domain": "theurbancrews.com",
-      "rank": 7,
-      "backlinks": 1,
-      "first_seen": "2024-05-06"
-    },
-    {
-      "domain": "futuristarchitecture.com",
-      "rank": 7,
-      "backlinks": 1,
-      "first_seen": "2024-02-26"
     }
   ],
   "anchors": [
@@ -343,8 +343,8 @@
     },
     {
       "anchor": "americanflat.com",
-      "backlinks": 210,
-      "referring_domains": 61
+      "backlinks": 197,
+      "referring_domains": 63
     },
     {
       "anchor": "here",
@@ -353,8 +353,8 @@
     },
     {
       "anchor": "Americanflat",
-      "backlinks": 89,
-      "referring_domains": 38
+      "backlinks": 88,
+      "referring_domains": 37
     },
     {
       "anchor": "americanflat",
@@ -364,6 +364,11 @@
     {
       "anchor": "View",
       "backlinks": 38,
+      "referring_domains": 1
+    },
+    {
+      "anchor": "Fleecy Sherpa Blanket",
+      "backlinks": 32,
       "referring_domains": 1
     },
     {
@@ -380,11 +385,6 @@
       "anchor": "Picture Frames",
       "backlinks": 22,
       "referring_domains": 2
-    },
-    {
-      "anchor": "Fleecy Sherpa Blanket",
-      "backlinks": 19,
-      "referring_domains": 1
     },
     {
       "anchor": "Website",
@@ -537,6 +537,42 @@
   ],
   "gained": [
     {
+      "domain": "awardcomb.com",
+      "rank": 51,
+      "backlinks": 8,
+      "first_seen": "2026-12-28"
+    },
+    {
+      "domain": "allinoneseotools.online",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-27"
+    },
+    {
+      "domain": "unanswered.io",
+      "rank": 0,
+      "backlinks": 1,
+      "first_seen": "2026-12-27"
+    },
+    {
+      "domain": "aifindme.com",
+      "rank": 0,
+      "backlinks": 17,
+      "first_seen": "2026-12-26"
+    },
+    {
+      "domain": "mareliberum.dev",
+      "rank": 0,
+      "backlinks": 2,
+      "first_seen": "2026-12-26"
+    },
+    {
+      "domain": "ify.directory",
+      "rank": 23,
+      "backlinks": 1,
+      "first_seen": "2026-12-22"
+    },
+    {
       "domain": "best-value-seo-service.com",
       "rank": 0,
       "backlinks": 1,
@@ -573,12 +609,6 @@
       "first_seen": "2026-12-17"
     },
     {
-      "domain": "mareliberum.dev",
-      "rank": 0,
-      "backlinks": 3,
-      "first_seen": "2026-12-17"
-    },
-    {
       "domain": "measuringtape.app",
       "rank": 0,
       "backlinks": 1,
@@ -598,12 +628,6 @@
     },
     {
       "domain": "draftcountdown.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-16"
-    },
-    {
-      "domain": "adventuresfrugalmom.com",
       "rank": 0,
       "backlinks": 1,
       "first_seen": "2026-12-16"
@@ -661,38 +685,32 @@
       "rank": 0,
       "backlinks": 1,
       "first_seen": "2026-12-12"
-    },
-    {
-      "domain": "kaupia.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-11"
-    },
-    {
-      "domain": "artfasad.com",
-      "rank": 0,
-      "backlinks": 1,
-      "first_seen": "2026-12-11"
-    },
-    {
-      "domain": "robuta.com",
-      "rank": 0,
-      "backlinks": 2,
-      "first_seen": "2026-12-11"
-    },
-    {
-      "domain": "gadgetsfeed.com",
-      "rank": 7,
-      "backlinks": 1,
-      "first_seen": "2026-12-11"
     }
   ],
   "lost": [
     {
       "domain": "tscentral.com",
       "rank": 0,
-      "backlinks": 46,
-      "lost_date": "2026-12-21"
+      "backlinks": 56,
+      "lost_date": "2026-12-27"
+    },
+    {
+      "domain": "mareliberum.dev",
+      "rank": 0,
+      "backlinks": 5,
+      "lost_date": "2026-12-26"
+    },
+    {
+      "domain": "unlv.edu",
+      "rank": 0,
+      "backlinks": 1,
+      "lost_date": "2026-12-23"
+    },
+    {
+      "domain": "adventuresfrugalmom.com",
+      "rank": 0,
+      "backlinks": 1,
+      "lost_date": "2026-12-23"
     },
     {
       "domain": "yukai.uk",
@@ -705,12 +723,6 @@
       "rank": 0,
       "backlinks": 1,
       "lost_date": "2026-12-18"
-    },
-    {
-      "domain": "mareliberum.dev",
-      "rank": 0,
-      "backlinks": 3,
-      "lost_date": "2026-12-17"
     },
     {
       "domain": "architectcommerce.com",
@@ -825,19 +837,7 @@
       "rank": 0,
       "backlinks": 3,
       "lost_date": "2026-09-23"
-    },
-    {
-      "domain": "cro.media",
-      "rank": 0,
-      "backlinks": 7,
-      "lost_date": "2026-09-10"
-    },
-    {
-      "domain": "illustrarch.com",
-      "rank": 0,
-      "backlinks": 1,
-      "lost_date": "2026-09-02"
     }
   ],
-  "generated_at": "2026-12-21T21:59:16+00:00"
+  "generated_at": "2026-12-28T23:42:52+00:00"
 }
